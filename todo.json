@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "task": "do the dishes"
+    },
+    {
+      "id": 2,
+      "task": "destroy earth"
+    },
+    {
+      "id": 3,
+      "task": "plant water"
+    },
+    {
+      "id": 4,
+      "task": "scroll insta"
+    },
+    {
+      "id": 5,
+      "task": "wake up at 5:00 am"
+    },
+    {
+      "id": 6,
+      "task": "list"
+    }
+  ]
+}
